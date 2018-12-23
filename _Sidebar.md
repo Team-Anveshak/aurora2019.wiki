@@ -4,4 +4,4 @@
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=zJTzSJk5vb0
 " target="_blank"><img src="http://img.youtube.com/vi/zJTzSJk5vb0/0.jpg" 
-alt="URC 2018 wrap up" width="240" height="180" border="5" /></a>
+alt="URC 2018 wrap up" width="200" height="150" border="5" /></a>
