@@ -2,10 +2,15 @@
 * Install accepted answer in [this forum](https://devtalk.nvidia.com/default/topic/1020915/opencv-and-webcam-problem-pixel-format-of-incoming-image-is-unsupported-by-opencv/)
 * Download latest OpenCV version from --> https://github.com/jetsonhacks/buildOpenCVTX2
 * Compile the cpp code below with
-  >  <i>g++ opencv_gst.cpp -o app `pkg-config --cflags --libs opencv`</i>
-* Onreceiver side run the following command:
+   ```
+   g++ opencv_gst.cpp -o app `pkg-config --cflags --libs opencv/`
+   ```
 
-  `gst-launch-1.0 udpsrc port=5000 ! application/x-rtp, encoding-name=H264,payload=96 !  rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! ximagesink sync=false`
+* On receiver side run the following command:
+
+  ```
+    gst-launch-1.0 udpsrc port=5000 ! application/x-rtp, encoding-name=H264,payload=96 !  rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! ximagesink sync=false
+  ```
 
 ***
 
