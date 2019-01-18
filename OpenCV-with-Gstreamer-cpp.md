@@ -1,11 +1,31 @@
-## 
+### Installing OpenCV
 * Install accepted answer in [this forum](https://devtalk.nvidia.com/default/topic/1020915/opencv-and-webcam-problem-pixel-format-of-incoming-image-is-unsupported-by-opencv/)
 * Download latest OpenCV version from --> https://github.com/jetsonhacks/buildOpenCVTX2
+### Installing gstreamer
+* ```
+   sudo apt-get install libgstreamer1.0-0 gstreamer1.0-plugins-base \
+   gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly \
+   gstreamer1.0-libav gstreamer1.0-doc gstreamer1.0-tools \
+   gstreamer1.0-x gstreamer1.0-alsa gstreamer1.0-pulseaudio
+  ```
+* For media IO
+  ```
+  sudo apt-get install zlib1g-dev libjpeg-dev libwebp-dev libpng-dev libtiff5-dev libjasper-dev libopenexr-dev libgdal-dev
+  ```
+* For video IO
+  ```
+  sudo apt-get install libdc1394-22-dev libavcodec-dev libavformat-dev libswscale-dev libtheora-dev libvorbis-dev libxvidcore-dev libx264-dev yasm libopencore-amrnb-dev libopencore-amrwb-dev libv4l-dev libxine2-dev
+  ```
+* Install gst-libav
+
+  https://www.archlinux.org/packages/extra/x86_64/gst-libav/
+
+***
+
 * Compile the cpp code below with
    ```
    g++ opencv_gst.cpp -o app `pkg-config --cflags --libs opencv/`
    ```
-
 * On receiver side run the following command:
 
   ```
